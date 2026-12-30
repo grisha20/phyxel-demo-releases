@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "channel": "demo",
+  "version": "0.4.0",
+  "releasedAtUtc": "2026-12-30T08:01:40Z",
+  "sha256": "a0e545a97e7d3b4875519f9c54b8689ac2557ba312239fbe0721176ee206017f",
+  "sizeBytes": 65265590,
+  "mirrors": [
+    "https://github.com/grisha20/phyxel-demo-releases/releases/download/v0.4.0/Phyxel-Demo-0.4.0-Setup.exe"
+  ],
+  "changelogRu": "Текущая демоверсия Phyxel 0.4.0.",
+  "changelogEn": "Current Phyxel Demo 0.4.0 release.",
+  "signature": "MEUCICZn60+obipoXS68lou1CQoiudOAMEUJdH5CzK19ghUCAiEA7MoJgcUP358Nr/U2Zmohbl4cA2T6P98uKpeRgGUq814="
+}
