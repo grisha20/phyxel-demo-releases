@@ -2,13 +2,13 @@
   "schema": 1,
   "channel": "demo",
   "version": "0.5.0",
-  "releasedAtUtc": "2026-12-31T04:08:44Z",
-  "sha256": "2ecfcfa3e1f4afd0d9ea1eea11b48d7a0973da0e3647dd8a633cc9bdc5ea9404",
-  "sizeBytes": 66748448,
+  "releasedAtUtc": "2026-12-31T04:29:00Z",
+  "sha256": "17eb4e7cf2af42d4df5717be515a0906c9d6549e7f57a1b7fd0d34ff26879f63",
+  "sizeBytes": 66754130,
   "mirrors": [
     "https://github.com/grisha20/phyxel-demo-releases/releases/download/v0.5.0/Phyxel-Demo-0.5.0-Setup.exe"
   ],
   "changelogRu": "• Новая вкладка «Биология»: живые муравьиные колонии — матка, рытьё ходов и камер в грунте, переноска пищи, склады, выводковые камеры, яйца и приманка.\n• Процедурный генератор построек в «Заготовках»: многоэтажные дома с интерьерами и 4 стиля мостов (ферменный, арочный, подвесной, эстакада).\n• Внутриигровая энциклопедия веществ (ПКМ по карточке материала или кнопка «?» в инспекторе) и обновлённый онлайн-каталог сцен с превью (все 54 демо-сцены и опыты доступны в каталоге).\n• Автоматическое обновление демо-версии с криптографической проверкой подписи и прогресс-баром.\n• Большое обновление химии: более 100 новых реакций (газы, кислоты, окислители, амальгамы ртути, катализаторы перекиси водорода, йод и спиртовая настойка йода, сера, хлорид золота, гидроксид алюминия, галлий + алюминий в воде).\n• Переработка физики: консервативное уплотнение осадка, направленные газовые струи, сохранение давления в полостях, улучшенные взрывы и разлёт осколков (взрывы ещё дорабатываются).\n• Исправлены кипение смесей обычной и тяжёлой воды, эффект попкорна при нагреве воды и ряд ошибок интерфейса (прокрутка и ввод на ползунках, символы шрифта).\n• Обновлён список поддержавших проект. Спасибо за поддержку!",
   "changelogEn": "• New Biology tab: living ant colonies with a digging queen, multi-tier tunnels, storage and brood chambers, food hauling, ant eggs, cohesive soil, and food bait.\n• Procedural structure generator in Blueprints: apartment buildings with furnished interiors and 4 bridge styles (truss, arch, suspension, trestle).\n• In-game Material Encyclopedia (RMB on any material card or '?' in the inspector) and redesigned online Scene Catalog with previews (all 54 demo scenes and experiments are now available there).\n• Built-in signed auto-updater for Phyxel Demo with progress bar and automatic relaunch.\n• Major chemistry expansion: 100+ new reactions (gases, acids, oxidizers, mercury amalgams, H2O2 catalysts, iodine and iodine tincture, sulfur, gold chloride, aluminium hydroxide, gallium-catalyzed aluminium + water).\n• Physics upgrades: conservative granular deposition, directed gas jets, saved cavity pressure, improved blasts and fragment coupling (blast physics is still being refined).\n• Fixed H2O/D2O mixture boiling, Leidenfrost water popcorn, and UI polish (mouse wheel & double-click input on sliders, missing font glyphs).\n• Updated Supporters list. Thank you for supporting Phyxel!",
-  "signature": "MEUCIQDR+rLcHll4/D98kn4woKa64lDJbqgLod/S8jS/Mj0cBAIgOI8KMaHvf69bOW5mJbz2iucrnr+mJFRXQ2ftmoUZRCs="
+  "signature": "MEUCIQDNH5k2iYgcOZH2V0gY/1wM9BQbJKAcvghE/VrhAxeelwIgM4+FEu7+Bhv/WSjJpTbvKDuNpBf8fO2UyZmb2wVZizQ="
 }
